@@ -1,0 +1,2 @@
+- `g:gui_dotnvim`
+  - It will be set to 1 to indicate dotnvim is running.
